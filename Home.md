@@ -1,6 +1,6 @@
 # Asynchronous WebAssembly compilation project
 
-Servo is a prototype web browser engine written in the <span class="plainlinks">[http://en.wikipedia.org/wiki/JavaScript RUST]</span> language.Servo uses a variety of back-end implementations for drawing graphics depending on the operating system.One of such back-end is only compatible with Android right now, and we want to extend and refactor that back-end to enable on all Linux systems..
+Servo is a prototype web browser engine written in the [RUST](http://en.wikipedia.org/wiki/JavaScript) language.Servo uses a variety of back-end implementations for drawing graphics depending on the operating system.One of such back-end is only compatible with Android right now, and we want to extend and refactor that back-end to enable on all Linux systems..
 
 # Introduction
 ## Servo
